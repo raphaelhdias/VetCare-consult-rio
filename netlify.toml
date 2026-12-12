@@ -1,0 +1,11 @@
+# Configuração de deploy no Netlify.
+# O Netlify detecta o Next.js sozinho e usa o adaptador oficial (OpenNext).
+# A variável DATABASE_URL NÃO fica aqui: cadastre-a no painel do Netlify
+# (Site configuration > Environment variables), porque contém a senha do banco.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
